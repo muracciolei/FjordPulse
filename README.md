@@ -34,6 +34,7 @@ icons/                  App-ikoner
 images/                 Illustrasjoner (webp)
 fonts/                  Selvhostede fonter
 og-image.png            Sosialt delebilde
+scripts/                Hjelpeskript (deploy til gh-pages)
 .nojekyll               Deaktiverer Jekyll på GitHub Pages
 ```
 
@@ -48,10 +49,19 @@ python3 -m http.server 8080
 
 ## Deploy til GitHub Pages
 
-Repoet inneholder den ferdigbygde statiske nettsiden. GitHub Pages publiserer `main`-grenen fra rot (`/`):
+Repoet inneholder den ferdigbygde statiske nettsiden, uten byggesteg.
 
-- Kilde: **Deploy from a branch** → `main` → `/ (root)`
+- `main` — kildekoden og hele prosjektet.
+- `gh-pages` — den publiserte nettsiden (GitHub Pages-kilde).
 - Adresse: https://muracciolei.github.io/FjordPulse/
+
+Etter en endring i `main` publiserer du på nytt med:
+
+```bash
+./scripts/deploy-gh-pages.sh
+```
+
+Skriptet kopierer de statiske filene til en midlertidig mappe og force-pusher dem til `gh-pages`. GitHub Pages bygger og publiserer automatisk.
 
 Alle stier i `index.html`, `manifest.webmanifest`, `sw.js`, `assets/app.js` og `assets/style.css` er relative, slik at appen fungerer både under en undermappe (`/FjordPulse/`) og i roten av et domene. `og:image` og `twitter:image` peker på den absolutte GitHub Pages-adressen.
 

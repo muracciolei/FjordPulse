@@ -1,0 +1,67 @@
+{
+  "name": "FjordPulse — C++ og norsk ingeniørkunst",
+  "short_name": "FjordPulse",
+  "description": "Et interaktivt dypdykk i C++, norsk ingeniørkunst og kraftbalansen som holder Norge oppe. Norsk og engelsk. Fungerer offline.",
+  "lang": "nb",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#061512",
+  "theme_color": "#04110f",
+  "categories": [
+    "education",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Simulatoren",
+      "short_name": "Simulator",
+      "description": "Juster kraftbalansen og se hva som skjer med frekvensen.",
+      "url": "./#simulator",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "LinkedIn-studio",
+      "short_name": "LinkedIn",
+      "description": "Lag tekst og bilde til LinkedIn-innlegget.",
+      "url": "./#linkedin",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
